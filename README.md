@@ -1,6 +1,6 @@
 Phishing Proof of Concept
 A project to detect phishing links using a machine learning backend and a Chrome extension frontend.
-
+<pre>
 phish_proof_of_concept/
 │
 ├── backend/
@@ -29,6 +29,7 @@ phish_proof_of_concept/
 │   └── test_links.html
 │
 └── README.md
+</pre>
 
 Folder and File Descriptions:
 
